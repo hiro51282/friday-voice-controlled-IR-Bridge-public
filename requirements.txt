@@ -1,0 +1,5 @@
+vosk
+pyaudio
+numpy
+requests
+RPi.GPIO

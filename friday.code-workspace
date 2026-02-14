@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"name": "friday",
+			"path": "."
+		},
+		{
+			"path": "../../../../../var/www/html"
+		}
+	],
+	"settings": {}
+}
